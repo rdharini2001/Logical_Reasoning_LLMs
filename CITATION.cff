@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use DiagRare, please cite the ICLR 2026 workshop paper."
+title: "DiagRare: reproducibility code and benchmark data"
+type: software
+authors:
+  - family-names: Raghavan
+    given-names: Dharini
+date-released: 2026-04-01
+url: "https://openreview.net/forum?id=T1YN5DwRjI"

@@ -1,0 +1,15 @@
+result,value
+benchmark_vignettes,696.0
+benchmark_diseases,58.0
+benchmark_rare_diseases,28.0
+benchmark_organ_systems,6.0
+benchmark_unique_findings,358.0
+top1_min,0.3160919540229885
+top1_max,1.0
+weakest_model_errors,476.0
+weakest_modal_error_count,278.0
+weakest_modal_error_true_diseases,45.0
+weakest_prediction_entropy_bits,3.3342823727683277
+ground_truth_entropy_bits,5.857980995127571
+claude_rare_top1,0.8630952380952381
+claude_rare_top3,0.9970238095238095
