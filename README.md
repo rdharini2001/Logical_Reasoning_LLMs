@@ -20,7 +20,7 @@
 ---
 
 <p align="center">
-  <img src="figures/central_illustration.png" alt="Clinical LLM reasoning under conflicting priors" width="920">
+  <img src="LLM_fig.png" alt="Clinical LLM reasoning under conflicting priors" width="920">
 </p>
 
 <p align="center">
