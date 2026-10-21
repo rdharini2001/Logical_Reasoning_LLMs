@@ -1,8 +1,6 @@
 <div align="center">
 
-# DiagRare
-
-### Deductive Constraint Satisfaction vs. Prevalence Priors in Clinical LLM Reasoning
+# DiagRare: Deductive Constraint Satisfaction vs. Prevalence Priors in Clinical LLM Reasoning
 
 [![ICLR 2026](https://img.shields.io/badge/ICLR%202026-LLM%20Reasoning%20Workshop-6C5CE7)](https://iclr.cc/virtual/2026/10020150)
 [![OpenReview](https://img.shields.io/badge/Paper-OpenReview-8C1D40)](https://openreview.net/forum?id=T1YN5DwRjI)
